@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Top 3 ranked movies of all time with brief descriptions, images, and sources.">
+    <title>Top 3 Ranked Movies of All Time</title>
+    <style>
+        body{font-family: Arial, Helvetica, sans-serif;line-height:1.5;margin:0;padding:0;background:#f8f9fb;color:#111}
+        header, main, footer{max-width:900px;margin:1rem auto;padding:1rem}
+        header{background:#0b5ed7;color:white}
+        h1{margin:0;font-size:1.8rem}
+        .movie{display:flex;gap:1rem;align-items:flex-start;margin:1rem 0;padding:0.5rem;border-radius:6px;background:white}
+        .movie img{max-width:180px;height:auto;border-radius:4px}
+        .meta{font-size:0.95rem;color:#333}
+        ol{padding-left:1.2rem}
+        a{color:#0b5ed7}
+        footer{font-size:0.9rem;color:#555;text-align:center}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Top 3 Ranked Movies of All Time</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Summary</h2>
+            <p class="meta">This page highlights three films frequently ranked among the best of all time across critics' lists and audience polls.</p>
+            <p>Sources used for reference: the <a href="https://www.imdb.com/chart/top/" target="_blank" rel="noopener">IMDb Top 250</a> and various critics' polls.</p>
+        </section>
+
+        <section>
+            <h2>Top 3</h2>
+            <ol>
+                <li>The Shawshank Redemption (1994)</li>
+                <li>The Godfather (1972)</li>
+                <li>The Dark Knight (2008)</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Gallery & Descriptions</h2>
+
+            <article class="movie" aria-labelledby="shawshank">
+                <img src="https://upload.wikimedia.org/wikipedia/en/8/81/ShawshankRedemptionMoviePoster.jpg" alt="The Shawshank Redemption poster">
+                <div>
+                    <h3 id="shawshank">The Shawshank Redemption (1994)</h3>
+                    <p class="meta">Directed by Frank Darabont — a story of hope and friendship in prison that has become a perennial favorites on audience lists.</p>
+                    <p>More info: <a href="https://www.imdb.com/title/tt0111161/" target="_blank" rel="noopener">IMDb page</a></p>
+                </div>
+            </article>
+
+            <article class="movie" aria-labelledby="godfather">
+                <img src="https://upload.wikimedia.org/wikipedia/en/1/1c/Godfather_ver1.jpg" alt="The Godfather poster">
+                <div>
+                    <h3 id="godfather">The Godfather (1972)</h3>
+                    <p class="meta">Directed by Francis Ford Coppola — an epic crime drama often cited as one of cinema's greatest achievements.</p>
+                    <p>More info: <a href="https://www.imdb.com/title/tt0068646/" target="_blank" rel="noopener">IMDb page</a></p>
+                </div>
+            </article>
+
+            <article class="movie" aria-labelledby="darkknight">
+                <img src="https://upload.wikimedia.org/wikipedia/en/8/8a/Dark_Knight.jpg" alt="The Dark Knight poster">
+                <div>
+                    <h3 id="darkknight">The Dark Knight (2008)</h3>
+                    <p class="meta">Directed by Christopher Nolan — a genre-defining superhero film praised for its performances and storytelling.</p>
+                    <p>More info: <a href="https://www.imdb.com/title/tt0468569/" target="_blank" rel="noopener">IMDb page</a></p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>Page created for demonstration. Validate this page with the <a href="https://validator.w3.org/" target="_blank" rel="noopener">W3C Markup Validation Service</a>.</p>
+    </footer>
+</body>
+</html>
